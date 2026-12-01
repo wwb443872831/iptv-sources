@@ -4,11 +4,17 @@
 
 | No.  | Channel Name | Source |
 | --- | ------------ | --- |
-| 1 | CGTN (576p) | [CGTN (576p)](http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225917/index.m3u8) |
-| 2 | CGTN Arabic (576p) | [CGTN Arabic (576p)](https://news.cgtn.com/resource/live/arabic/cgtn-a.m3u8) |
-| 3 | CGTN Documentary (1080p) | [CGTN Documentary (1080p)](https://english-livebkali.cgtn.com/live/doccgtn.m3u8) |
-| 4 | CGTN Español (576p) | [CGTN Español (576p)](https://news.cgtn.com/resource/live/espanol/cgtn-e.m3u8) |
-| 5 | CGTN Français (576p) | [CGTN Français (576p)](https://news.cgtn.com/resource/live/french/cgtn-f.m3u8) |
-| 6 | CGTN Русский (576p) | [CGTN Русский (576p)](https://news.cgtn.com/resource/live/russian/cgtn-r.m3u8) |
+| 1 | CGTN Documentary (1080p) | [CGTN Documentary (1080p)](https://english-livebkali.cgtn.com/live/doccgtn.m3u8) |
+| 2 | CGTN (1080p) | [CGTN (1080p)](https://english-livebkali.cgtn.com/live/encgtn.m3u8) |
+| 3 | CGTN Arabic (1080p) | [CGTN Arabic (1080p)](https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8) |
+| 4 | CGTN French (1080p) | [CGTN French (1080p)](https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8) |
+| 5 | CGTN Russian (1080p) | [CGTN Russian (1080p)](https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8) |
+| 6 | CGTN Spanish (1080p) | [CGTN Spanish (1080p)](https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8) |
+| 7 | China Travel (1080p) | [China Travel (1080p)](https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8) |
+| 8 | CGTN Global Biz (1080p) | [CGTN Global Biz (1080p)](https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8) |
+| 9 | Discovering China (1080p) | [Discovering China (1080p)](https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8) |
+| 10 | Close-Up China (1080p) | [Close-Up China (1080p)](https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8) |
+| 11 | Chine Merveille (1080p) | [Chine Merveille (1080p)](https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8) |
+| 12 | China en Vivo (1080p) | [China en Vivo (1080p)](https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8) |
 
-Updated at **Mon Nov 30 2026 05:21:26 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 01 2026 13:15:08 GMT+0000 (Coordinated Universal Time)**
