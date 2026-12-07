@@ -68,50 +68,52 @@
 | 62 | Dragon TV International | [Dragon TV International](https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8) |
 | 63 | Dunhuang TV (1080p) | [Dunhuang TV (1080p)](http://117.156.28.119/270000001111/1110000028/index.m3u8) |
 | 64 | Fengshang Shopping Channel (1080p) | [Fengshang Shopping Channel (1080p)](http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw) |
-| 65 | Fujian Comprehensive Channel | [Fujian Comprehensive Channel](http://120.39.52.202:5140/福建综合) |
-| 66 | Golden Eagle Cartoon (576p) | [Golden Eagle Cartoon (576p)](http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8) |
-| 67 | Guangdong Satellite TV | [Guangdong Satellite TV](https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8) |
-| 68 | Guangxi Variety & Travel Channel | [Guangxi Variety & Travel Channel](http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1) |
-| 69 | Guangzhou TV | [Guangzhou TV](https://tencentplaybusiness.gztv.com/live/zonghes.m3u8) |
-| 70 | Guizhou TV (576p) | [Guizhou TV (576p)](http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU) |
-| 71 | Harbin Comprehensive News Channel | [Harbin Comprehensive News Channel](https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594) |
-| 72 | Harbin Movie Channel | [Harbin Movie Channel](https://stream.hrbtv.net/yspd/playlist.m3u8) |
-| 73 | Hebei TV (2160p) | [Hebei TV (2160p)](https://event.pull.hebtv.com/live/live101.m3u8) |
-| 74 | Hebi News Channel (480p) [Not 24/7] | [Hebi News Channel (480p)  Not 24/7](http://pili-live-hls.hebitv.com/hebi/hebi.m3u8) |
-| 75 | Heilongjiang TV (1080p) | [Heilongjiang TV (1080p)](http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8) |
-| 76 | Hezheng TV | [Hezheng TV](http://117.156.28.119/270000001111/1110000149/index.m3u8) |
-| 77 | High Channel TV (1080p) | [High Channel TV (1080p)](http://117.156.28.119/270000001111/1110000146/index.m3u8) |
-| 78 | HomePlus | [HomePlus](https://homeplushls.wns.live/hls/stream.m3u8) |
-| 79 | Hunan Economy Channel | [Hunan Economy Channel](https://p8.vzan.com/slowlive/415983998730568937/live.m3u8) |
-| 80 | Hunan News Channel | [Hunan News Channel](http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8) |
-| 81 | Hunan Politics & Law Channel | [Hunan Politics & Law Channel](http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8) |
-| 82 | Hunan TV (2160p) | [Hunan TV (2160p)](http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8) |
-| 83 | Hunan Womens Channel | [Hunan Womens Channel](http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8) |
-| 84 | Jiangsu City Channel (576p) | [Jiangsu City Channel (576p)](http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS) |
-| 85 | Jiangsu Educational Channel (576p) | [Jiangsu Educational Channel (576p)](http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225923/index.m3u8) |
-| 86 | Jiangsu Movie Channel (576p) | [Jiangsu Movie Channel (576p)](http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8) |
-| 87 | Jiangsu Public & News Channel (576p) | [Jiangsu Public & News Channel (576p)](http://183.207.248.71/gitv/live1/G_JSGG/G_JSGG) |
-| 88 | Jiangsu Satellite TV (1080p) | [Jiangsu Satellite TV (1080p)](http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8) |
-| 89 | Jiangsu Sports & Leisure Channel (576p) | [Jiangsu Sports & Leisure Channel (576p)](http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY) |
-| 90 | Jiangsu Variety Channel (576p) [Not 24/7] | [Jiangsu Variety Channel (576p)  Not 24/7](http://183.207.248.71/gitv/live1/G_JSZY/G_JSZY) |
-| 91 | Jiangxi Children's Channel | [Jiangxi Children's Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8) |
-| 92 | Jiangxi City Channel | [Jiangxi City Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8) |
-| 93 | Jiangxi Economy & Life Channel | [Jiangxi Economy & Life Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8) |
-| 94 | Jiangxi Movie Channel | [Jiangxi Movie Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8) |
-| 95 | Jiangxi Public & Agriculture Channel | [Jiangxi Public & Agriculture Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv5.m3u8) |
-| 96 | Jiangxi TV (1080p) | [Jiangxi TV (1080p)](http://39.134.115.163:8080/PLTV/88888910/224/3221225705/index.m3u8) |
-| 97 | Jilin City Channel | [Jilin City Channel](https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8) |
-| 98 | Jilin Lifestyle Channel | [Jilin Lifestyle Channel](https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8) |
-| 99 | Jilin Movie Channel | [Jilin Movie Channel](https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8) |
-| 100 | Jilin Rural Channel | [Jilin Rural Channel](https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8) |
-| 101 | Jingmen Comprehensive News Channel | [Jingmen Comprehensive News Channel](https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036) |
-| 102 | Jiuquan TV News Comprehensive Channel (576p) | [Jiuquan TV News Comprehensive Channel (576p)](http://117.156.28.119/270000001111/1110000001/index.m3u8) |
-| 103 | Kangba TV | [Kangba TV](http://110.185.237.164:8888/hls/30/index.m3u8) |
-| 104 | Lanzhou Comprehensive News Channel | [Lanzhou Comprehensive News Channel](https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8) |
-| 105 | Lanzhou Culture & Tourism Channel | [Lanzhou Culture & Tourism Channel](https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8) |
-| 106 | Liangshan TV [Not 24/7] | [Liangshan TV  Not 24/7](http://118.122.2.29:9999/hls/47/index.m3u8) |
-| 107 | Liaoning TV (1080p) | [Liaoning TV (1080p)](http://39.134.39.37/PLTV/88888888/224/3221226209/index.m3u8) |
-| 108 | Nanchang News & Generalist Channel | [Nanchang News & Generalist Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8) |
-| 109 | Nei Monggol TV 2 Mongolian Culture Channel | [Nei Monggol TV 2 Mongolian Culture Channel](http://1.24.190.98:10080/hls/40/index.m3u8) |
+| 65 | Fujian Children's Channel | [Fujian Children's Channel](http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8) |
+| 66 | Fujian Comprehensive Channel | [Fujian Comprehensive Channel](http://120.39.52.202:5140/福建综合) |
+| 67 | Fujian Straits TV | [Fujian Straits TV](http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8) |
+| 68 | Golden Eagle Cartoon (576p) | [Golden Eagle Cartoon (576p)](http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8) |
+| 69 | Guangdong Satellite TV | [Guangdong Satellite TV](https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8) |
+| 70 | Guangxi Variety & Travel Channel | [Guangxi Variety & Travel Channel](http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1) |
+| 71 | Guangzhou TV | [Guangzhou TV](https://tencentplaybusiness.gztv.com/live/zonghes.m3u8) |
+| 72 | Guizhou TV (576p) | [Guizhou TV (576p)](http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU) |
+| 73 | Harbin Comprehensive News Channel | [Harbin Comprehensive News Channel](https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594) |
+| 74 | Harbin Movie Channel | [Harbin Movie Channel](https://stream.hrbtv.net/yspd/playlist.m3u8) |
+| 75 | Hebei TV (2160p) | [Hebei TV (2160p)](https://event.pull.hebtv.com/live/live101.m3u8) |
+| 76 | Hebi News Channel (480p) [Not 24/7] | [Hebi News Channel (480p)  Not 24/7](http://pili-live-hls.hebitv.com/hebi/hebi.m3u8) |
+| 77 | Heilongjiang TV (1080p) | [Heilongjiang TV (1080p)](http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8) |
+| 78 | Hezheng TV | [Hezheng TV](http://117.156.28.119/270000001111/1110000149/index.m3u8) |
+| 79 | High Channel TV (1080p) | [High Channel TV (1080p)](http://117.156.28.119/270000001111/1110000146/index.m3u8) |
+| 80 | HomePlus | [HomePlus](https://homeplushls.wns.live/hls/stream.m3u8) |
+| 81 | Hunan Economy Channel | [Hunan Economy Channel](https://p8.vzan.com/slowlive/415983998730568937/live.m3u8) |
+| 82 | Hunan News Channel | [Hunan News Channel](http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8) |
+| 83 | Hunan Politics & Law Channel | [Hunan Politics & Law Channel](http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8) |
+| 84 | Hunan TV (2160p) | [Hunan TV (2160p)](http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8) |
+| 85 | Hunan Womens Channel | [Hunan Womens Channel](http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8) |
+| 86 | Jiangsu City Channel (576p) | [Jiangsu City Channel (576p)](http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS) |
+| 87 | Jiangsu Educational Channel (576p) | [Jiangsu Educational Channel (576p)](http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225923/index.m3u8) |
+| 88 | Jiangsu Movie Channel (576p) | [Jiangsu Movie Channel (576p)](http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8) |
+| 89 | Jiangsu Public & News Channel (576p) | [Jiangsu Public & News Channel (576p)](http://183.207.248.71/gitv/live1/G_JSGG/G_JSGG) |
+| 90 | Jiangsu Satellite TV (1080p) | [Jiangsu Satellite TV (1080p)](http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8) |
+| 91 | Jiangsu Sports & Leisure Channel (576p) | [Jiangsu Sports & Leisure Channel (576p)](http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY) |
+| 92 | Jiangsu Variety Channel (576p) [Not 24/7] | [Jiangsu Variety Channel (576p)  Not 24/7](http://183.207.248.71/gitv/live1/G_JSZY/G_JSZY) |
+| 93 | Jiangxi Children's Channel | [Jiangxi Children's Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8) |
+| 94 | Jiangxi City Channel | [Jiangxi City Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8) |
+| 95 | Jiangxi Economy & Life Channel | [Jiangxi Economy & Life Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8) |
+| 96 | Jiangxi Movie Channel | [Jiangxi Movie Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8) |
+| 97 | Jiangxi Public & Agriculture Channel | [Jiangxi Public & Agriculture Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv5.m3u8) |
+| 98 | Jiangxi TV (1080p) | [Jiangxi TV (1080p)](http://39.134.115.163:8080/PLTV/88888910/224/3221225705/index.m3u8) |
+| 99 | Jilin City Channel | [Jilin City Channel](https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8) |
+| 100 | Jilin Lifestyle Channel | [Jilin Lifestyle Channel](https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8) |
+| 101 | Jilin Movie Channel | [Jilin Movie Channel](https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8) |
+| 102 | Jilin Rural Channel | [Jilin Rural Channel](https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8) |
+| 103 | Jingmen Comprehensive News Channel | [Jingmen Comprehensive News Channel](https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036) |
+| 104 | Jiuquan TV News Comprehensive Channel (576p) | [Jiuquan TV News Comprehensive Channel (576p)](http://117.156.28.119/270000001111/1110000001/index.m3u8) |
+| 105 | Kangba TV | [Kangba TV](http://110.185.237.164:8888/hls/30/index.m3u8) |
+| 106 | Lanzhou Comprehensive News Channel | [Lanzhou Comprehensive News Channel](https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8) |
+| 107 | Lanzhou Culture & Tourism Channel | [Lanzhou Culture & Tourism Channel](https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8) |
+| 108 | Liangshan TV [Not 24/7] | [Liangshan TV  Not 24/7](http://118.122.2.29:9999/hls/47/index.m3u8) |
+| 109 | Liaoning TV (1080p) | [Liaoning TV (1080p)](http://39.134.39.37/PLTV/88888888/224/3221226209/index.m3u8) |
+| 110 | Nanchang News & Generalist Channel | [Nanchang News & Generalist Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8) |
+| 111 | Nei Monggol TV 2 Mongolian Culture Channel | [Nei Monggol TV 2 Mongolian Culture Channel](http://1.24.190.98:10080/hls/40/index.m3u8) |
 
-Updated at **Sun Dec 06 2026 04:59:35 GMT+0000 (Coordinated Universal Time)**
+Updated at **Mon Dec 07 2026 05:24:07 GMT+0000 (Coordinated Universal Time)**
