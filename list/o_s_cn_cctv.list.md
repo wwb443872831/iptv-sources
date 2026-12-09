@@ -19,4 +19,4 @@
 | 13 | CCTV-Women's Fashion (1080p) | [CCTV-Women's Fashion (1080p)](http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub) |
 | 14 | CCTV-World Geography (1080p) | [CCTV-World Geography (1080p)](http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub) |
 
-Updated at **Tue Dec 08 2026 09:08:31 GMT+0000 (Coordinated Universal Time)**
+Updated at **Wed Dec 09 2026 08:43:48 GMT+0000 (Coordinated Universal Time)**
