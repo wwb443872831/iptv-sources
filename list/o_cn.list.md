@@ -118,4 +118,4 @@
 | 112 | Nanchang News & Generalist Channel | [Nanchang News & Generalist Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8) |
 | 113 | Nei Monggol TV 2 Mongolian Culture Channel | [Nei Monggol TV 2 Mongolian Culture Channel](http://1.24.190.98:10080/hls/40/index.m3u8) |
 
-Updated at **Mon Dec 14 2026 11:43:37 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 15 2026 17:45:12 GMT+0000 (Coordinated Universal Time)**
