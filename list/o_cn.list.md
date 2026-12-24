@@ -79,7 +79,7 @@
 | 73 | Guangzhou TV | [Guangzhou TV](https://tencentplaybusiness.gztv.com/live/zonghes.m3u8) |
 | 74 | Guizhou TV (2160p) | [Guizhou TV (2160p)](https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8) |
 | 75 | Harbin Comprehensive News Channel | [Harbin Comprehensive News Channel](https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594) |
-| 76 | Harbin Movie Channel | [Harbin Movie Channel](https://stream.hrbtv.net/yspd/playlist.m3u8) |
+| 76 | Harbin Movie Channel | [Harbin Movie Channel](http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8) |
 | 77 | Hebei TV (540p) | [Hebei TV (540p)](https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8) |
 | 78 | Hebi News Channel (480p) [Not 24/7] | [Hebi News Channel (480p)  Not 24/7](http://pili-live-hls.hebitv.com/hebi/hebi.m3u8) |
 | 79 | Heilongjiang TV (1080p) | [Heilongjiang TV (1080p)](http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8) |
@@ -119,4 +119,4 @@
 | 113 | Nanchang News & Generalist Channel | [Nanchang News & Generalist Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8) |
 | 114 | Nei Monggol TV 2 Mongolian Culture Channel | [Nei Monggol TV 2 Mongolian Culture Channel](http://1.24.190.98:10080/hls/40/index.m3u8) |
 
-Updated at **Wed Dec 23 2026 04:09:16 GMT+0000 (Coordinated Universal Time)**
+Updated at **Thu Dec 24 2026 04:16:41 GMT+0000 (Coordinated Universal Time)**
