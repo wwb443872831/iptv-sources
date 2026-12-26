@@ -10,7 +10,7 @@
 | 4 | Beijing Traffic Radio TV | [Beijing Traffic Radio TV](http://123.56.24.28:1935/live/fm1039/96K/tzwj_video.m3u8) |
 | 5 | Beijing Youth Radio | [Beijing Youth Radio](http://audiolive.rbc.cn:1935/live/am927/96K/tzwj_video.m3u8) |
 | 6 | Bread TV面包台 (720p) | [Bread TV面包台 (720p)](https://video.bread-tv.com:8091/hls-live24/online/index.m3u8) |
-| 7 | BRTV Kaku Childrens Channel | [BRTV Kaku Childrens Channel](http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8) |
+| 7 | BRTV Kaku Childrens Channel (1080p) | [BRTV Kaku Childrens Channel (1080p)](http://221.120.140.115:8000/play/a01f) |
 | 8 | BRTV 北京卫视 (1080p) | [BRTV 北京卫视 (1080p)](http://go.bkpcp.top/mg/bjws) |
 | 9 | BRTV 北京卫视 | [BRTV 北京卫视](http://ivi.bupt.edu.cn/hls/btv1.m3u8) |
 | 10 | CCTV-1 (1080p) | [CCTV-1 (1080p)](http://69.30.245.50/live/cctv1.m3u8) |
@@ -29,4 +29,4 @@
 | 23 | CCTV-9 (576i) | [CCTV-9 (576i)](https://xykt-fix.github.io/Y77.m3u8) |
 | 24 | CCTV-10 (720p) | [CCTV-10 (720p)](http://74.91.26.218:82/live/cctv10hd.m3u8) |
 
-Updated at **Fri Dec 25 2026 03:57:54 GMT+0000 (Coordinated Universal Time)**
+Updated at **Sat Dec 26 2026 03:56:24 GMT+0000 (Coordinated Universal Time)**
