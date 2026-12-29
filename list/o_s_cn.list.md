@@ -29,4 +29,4 @@
 | 23 | CCTV-9 (576i) | [CCTV-9 (576i)](https://xykt-fix.github.io/Y77.m3u8) |
 | 24 | CCTV-10 (720p) | [CCTV-10 (720p)](http://74.91.26.218:82/live/cctv10hd.m3u8) |
 
-Updated at **Mon Dec 28 2026 03:59:43 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 29 2026 05:22:57 GMT+0000 (Coordinated Universal Time)**
