@@ -11,7 +11,7 @@
 | 5 | Anshun Comprehensive News Channel | [Anshun Comprehensive News Channel](https://hplayer1.juyun.tv/camera/154379194.m3u8) |
 | 6 | Baicheng TV | [Baicheng TV](https://stream2.jlntv.cn/baicheng1/sd/live.m3u8) |
 | 7 | Beijing Satellite TV [Not 24/7] | [Beijing Satellite TV  Not 24/7](http://ivi.bupt.edu.cn/hls/btv1.m3u8) |
-| 8 | Beijing Satellite TV HD (1080p) | [Beijing Satellite TV HD (1080p)](http://go.bkpcp.top/mg/bjws) |
+| 8 | Beijing Satellite TV HD (2160p) | [Beijing Satellite TV HD (2160p)](http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR) |
 | 9 | Bingtuan Satellite TV (540p) [Not 24/7] | [Bingtuan Satellite TV (540p)  Not 24/7](http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8) |
 | 10 | Bread TV (720p) | [Bread TV (720p)](https://video.bread-tv.com:8091/hls-live24/online/index.m3u8) |
 | 11 | BRTV Kaku Childrens Channel (1080p) | [BRTV Kaku Childrens Channel (1080p)](http://221.120.140.115:8000/play/a01f) |
@@ -120,4 +120,4 @@
 | 114 | Nanchang News & Generalist Channel | [Nanchang News & Generalist Channel](https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8) |
 | 115 | Nei Monggol TV 2 Mongolian Culture Channel | [Nei Monggol TV 2 Mongolian Culture Channel](http://1.24.190.98:10080/hls/40/index.m3u8) |
 
-Updated at **Tue Dec 29 2026 05:22:57 GMT+0000 (Coordinated Universal Time)**
+Updated at **Wed Dec 30 2026 04:18:08 GMT+0000 (Coordinated Universal Time)**
